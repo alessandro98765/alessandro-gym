@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    /* Fondo animado con gradientes oscuros */
+    background: linear-gradient(-45deg, #232526, #311414, #8f231b, #d81b1b);
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+}
+
+@keyframes gradientBG {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+/* titulo */
+header{
+    color: white;
+    background-color:#232526;
+    text-align: center;
+    padding: 10px;
+}
+h1 {
+    font-family: 'Arial Black', sans-serif;
+    font-size: 3em;
+    text-align: center;
+    text-shadow: 2px 2px 4px #000;
+}
+
+ /*bloque del menu */
+ header nav ul {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    background: #232526;
+}
+
+header nav ul li a {
+    display: block;
+    text-align: center;
+    padding: 10px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+    border: 1px solid #8f231b;
+}
+
+header nav ul li a:hover {
+    background: #8f231b;
+}
+/* imagen */
+.header-grid {
+    display: grid;
+    grid-template-columns: 120px 1fr 120px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.logo {
+    grid-column: 1;
+    justify-self: start;
+    width: 100px;
+    height: auto;
+}
+
+.header-grid h1 {
+    grid-column: 2;
+    justify-self: center;
+    margin: 0;
+}
+/* main */
+main {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 30px;
+}
+
+.main-left, .main-right {
+    display: inline-block;
+    background: rgba(35, 37, 38, 0.8);
+    color: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    /* El ancho y alto se ajustan automáticamente al contenido */
+    width: auto;
+    height: auto;
+    max-width: 100%;
+}
+
+.main-left img {
+    display: block;
+    max-width: 100%;
+    border-radius: 10px;
+}
+.map-block {
+    background: rgba(35, 37, 38, 0.8);
+    color: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 30px 20px; /* Espacio de 20px a los lados */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    max-width: none; /* Permite ocupar más ancho */
+    text-align: center;
+}
+
+.map-block h2 {
+    margin-bottom: 15px;
+}
+
+.map-block iframe {
+    width: 100%;
+    height: 450px;
+    border-radius: 10px;
+    border: none;
+    max-width: 100%;
+}

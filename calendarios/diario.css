@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    /* Fondo animado con gradientes oscuros */
+    background: linear-gradient(-45deg, #232526, #311414, #8f231b, #d81b1b);
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+}
+
+@keyframes gradientBG {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+/* titulo */
+header{
+    color: white;
+    background-color:#232526;
+    text-align: center;
+    padding: 10px;
+}
+h1 {
+    font-family: 'Arial Black', sans-serif;
+    font-size: 3em;
+    text-align: center;
+    text-shadow: 2px 2px 4px #000;
+}
+
+ /*bloque del menu */
+ header nav ul {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    background: #232526;
+}
+
+header nav ul li a {
+    display: block;
+    text-align: center;
+    padding: 10px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+    border: 1px solid #8f231b;
+}
+
+header nav ul li a:hover {
+    background: #8f231b;
+}
+
+
+main {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 30px;
+}
+
+.grid-item {
+    background: rgba(35, 37, 38, 0.8);
+    color: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    text-align: center;
+}
+/* bloque calendario */
+.calendar-block {
+  background: rgba(35, 37, 38, 0.85); /* fondo oscuro con transparencia */
+  border: 2px solid #8f231b; 
+  border-radius: 15px;
+  padding: 30px;
+  max-width: 350px;
+  margin: 0 auto; /* centrar en la página */
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+.calendar-block input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #8f231b;
+  font-size: 1.1em;
+  text-align: center;
+  outline: none;
+}
