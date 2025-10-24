@@ -130,3 +130,18 @@ main {
     background: #d81b1b;
 }
 
+/* imagen */
+.header-grid {
+    display: grid;
+    grid-template-columns: 120px 1fr 120px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.logo {
+  grid-column: 1;
+  justify-self: start;
+  width: 100%;
+  width: 200px; /* no pasa de 300px */
+  height: auto;
+  border-radius: 10%;
+}

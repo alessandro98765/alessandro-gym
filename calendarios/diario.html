@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="stylesheet" href="diario.css" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vanillajs-datepicker@1.3.4/dist/css/datepicker.min.css">
-  <title>Calendario 2025</title>
+  <title>Mensualidad Diario - Alessandro Gym</title>
 </head>
 <body>
   <header>
     <div class="header-grid">
-      <img src="../img/logo.png" alt="Logo de Alessandro Gym" class="logo">
+      <img src="../img/logo alessandro gym.jpg" alt="Logo de Alessandro Gym" class="logo">
       <h1>ALESSANDRO GYM</h1>
     </div>
     <div class="menu">
@@ -19,27 +19,63 @@
           <li><a href="../index.html">Inicio</a></li>
           <li><a href="../mensualidades.html">Mensualidades</a></li>
           <li><a href="../suplementos.html">Suplementos</a></li>
-          <li><a href="../pedidos.html">Pedidos</a></li>
+          <li><a href="../pedidos.html">Contactanos</a></li>
         </ul>
       </nav>
     </div>
   </header>
+
   <main>
-  <h2>Calendario Interactivo 2025</h2>
+    <h2>Mensualidad Diario</h2>
 
-  <div class="calendar-block">
-    <input 
-      type="text" 
-      id="datepicker" 
-      class="form-control" 
-      autocomplete="off" 
-      placeholder="Selecciona una fecha">
-  </div>
-</main>
+    <div class="main-container">
+      <!-- Lado izquierdo: calendario -->
+      <section class="calendar-section">
+        <h3>Selecciona tu fecha de inicio</h3>
+        <div class="calendar-block">
+          <input 
+            type="text" 
+            id="datepicker" 
+            class="form-control" 
+            autocomplete="off" 
+            placeholder="Selecciona una fecha">
+        </div>
+      </section>
 
- <script src="https://cdn.jsdelivr.net/npm/vanillajs-datepicker@1.3.4/dist/js/datepicker-full.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/vanillajs-datepicker@1.3.4/dist/js/locales/es.js"></script>
-<script src="diario.js"></script>
+      <!-- Lado derecho: precios y descripción -->
+      <section class="info-section">
+        <h3>MENSUALIDAD DIARIO</h3>
+        <p>
+         Ideal para quienes desean entrenar por un mes de Lunes a viernes, con la 
+ posibilidad de recuperar un día por inasistencia (sábado).
+        </p>
+        <p>HORARIOS DE ATENCIÓN:</p>
+        <P>LUNES A VIERNES: 6:40 AM - 10:00 PM</P>
+        <P>SÁBADO: 9:00 AM - 7:00 PM</P>
+        <ul class="benefits">
+          <li>🏋️ Acceso de lunes a viernes </li>
+          <li>🧍 Guia con instructor</li>
+          <li>⚖️ Control de peso</li>
+          <li>🍴 Plan de alimentacion(opcional)</li>
+          <li>📝 Plan de entrenamiento(opcional)</li>
+        </ul>
+        <div class="price-box">
+          <h3>GENERAL</h3>
+          <h4>Precio: <span>S/ 100</span></h4>
+          <p></p> 
+          <h3>VIP</h3>
+          <h4>Precio: <span>S/ 130</span></h4>
+          <p>Incluye 30 minutos de trotadora electrica</p>
+          <p>+</p>
+          <p>WI-FI</p>
+        </div>
+      </section>
+    </div>
+  </main>
 
+  <script src="https://cdn.jsdelivr.net/npm/vanillajs-datepicker@1.3.4/dist/js/datepicker-full.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanillajs-datepicker@1.3.4/dist/js/locales/es.js"></script>
+  <script src="diario.js"></script>
 </body>
 </html>
+

@@ -1,0 +1,226 @@
+/* ======= RESETEO GENERAL ======= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(-45deg, #232526, #311414, #8f231b, #d81b1b);
+  background-size: 400% 400%;
+  animation: gradientBG 10s ease infinite;
+  color: white;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ======= HEADER ======= */
+header {
+  background-color: #232526;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+h1 {
+  font-family: 'Arial Black', sans-serif;
+  font-size: 3em;
+  text-shadow: 2px 2px 4px #000;
+}
+
+header nav ul {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  list-style: none;
+  gap: 10px;
+  background: #232526;
+  padding: 0;
+  margin-top: 10px;
+}
+
+header nav ul li a {
+  display: block;
+  text-align: center;
+  padding: 10px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  border: 1px solid #8f231b;
+  transition: 0.3s;
+}
+
+header nav ul li a:hover {
+  background: #8f231b;
+}
+
+/* ======= CONTENIDO PRINCIPAL ======= */
+main {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+main h2 {
+  font-size: 2em;
+  margin-bottom: 30px;
+  text-shadow: 1px 1px 3px black;
+}
+
+/* ======= CONTENEDOR PRINCIPAL ======= */
+.main-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: wrap;
+  background: rgba(35, 37, 38, 0.85);
+  border-radius: 15px;
+  padding: 40px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* ======= SECCIÓN CALENDARIO ======= */
+.calendar-section {
+  flex: 1;
+  min-width: 300px;
+  text-align: center;
+}
+
+.calendar-section h3 {
+  margin-bottom: 15px;
+}
+
+.calendar-block {
+  background: rgba(35, 37, 38, 0.9);
+  border: 2px solid #8f231b;
+  border-radius: 15px;
+  padding: 30px;
+  position: relative;
+  overflow: visible !important;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+.calendar-block input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #8f231b;
+  font-size: 1.1em;
+  text-align: center;
+  outline: none;
+  background-color: #111;
+  color: #fff;
+}
+
+/* ======= SECCIÓN INFORMACIÓN ======= */
+.info-section {
+  flex: 1;
+  min-width: 300px;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  text-align: left;
+}
+
+.info-section h3 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.info-section p {
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.benefits {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 25px;
+}
+
+.benefits li {
+  margin: 8px 0;
+  font-size: 1.1em;
+}
+
+/* ======= PRECIO ======= */
+.price-box {
+  text-align: center;
+  border: 2px solid #8f231b;
+  padding: 20px;
+  border-radius: 10px;
+  background: rgba(35, 37, 38, 0.8);
+}
+
+.price-box h4 {
+  color: #fff;
+  font-size: 1.5em;
+}
+
+.price-box span {
+  color: #ff3b3b;
+  font-weight: bold;
+}
+
+/* ======= RESPONSIVE ======= */
+@media (max-width: 768px) {
+  .main-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .calendar-section, .info-section {
+    width: 100%;
+  }
+}
+
+/* ======= CALENDARIO ======= */
+.datepicker, .datepicker-dropdown {
+  z-index: 999999 !important;
+  position: absolute !important;
+  overflow: visible !important;
+}
+
+.datepicker-dropdown {
+  background-color: #fff !important;
+  color: #000 !important;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.selected-green {
+  background-color: #22c55e !important; /* Verde */
+  color: white !important;
+  border-radius: 50%;
+}
+
+.selected-yellow {
+  background-color: #facc15 !important; /* Amarillo */
+  color: black !important;
+  border-radius: 50%;
+}
+
+/* imagen */
+.header-grid {
+    display: grid;
+    grid-template-columns: 120px 1fr 120px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.logo {
+  grid-column: 1;
+  justify-self: start;
+  width: 100%;
+  width: 200px; /* no pasa de 300px */
+  height: auto;
+  border-radius: 10%;
+}
